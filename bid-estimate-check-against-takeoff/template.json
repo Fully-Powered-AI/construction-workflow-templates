@@ -1,0 +1,44 @@
+{
+  "id": "bid-estimate-check-against-takeoff",
+  "name": "Bid estimate check against the takeoff",
+  "kind": "workflow-template",
+  "version": "0.1.0",
+  "summary": "Before an estimate is finalised into a bid, the estimator gets one check report: quantities and units set against the takeoff, every line total recomputed, subcontractor quotes not carried or carried twice, and inclusions or exclusions the estimate contradicts. The estimator decides every number.",
+  "directory": "https://fullypowered.ai/workflows/bid-estimate-check-against-takeoff/",
+  "primary_function": "functions/sales",
+  "functions": [
+    "functions/sales"
+  ],
+  "industries": [
+    "industries/construction"
+  ],
+  "situations": [
+    "situations/established-businesses",
+    "situations/growth-and-scaling"
+  ],
+  "related": [
+    "estimate-basis-pack",
+    "vendor-quote-comparison",
+    "bid-or-no-bid-and-rfp-response-plan"
+  ],
+  "evidence": {
+    "written_by": "FullyPowered AI",
+    "source_and_rights_reviewed": true,
+    "editorially_reviewed": "2026-11-30",
+    "package_format_valid": true,
+    "tested_environments": [],
+    "tried_on_example": [
+      {
+        "product": "Claude",
+        "date": "2026-11-30",
+        "record": "public/trial.md"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "kind": "own",
+      "title": "FullyPowered AI's own map of construction estimating, written from how an estimator checks a priced estimate before it becomes a bid: fixed exports with stated column headers, numbered comparisons by item, every line total recomputed by one stated rule, quotes traced to the lines that carry them, and an estimator who decides every number."
+    }
+  ]
+}

@@ -4,6 +4,14 @@
   "term": "industries/construction",
   "templates": [
     {
+      "id": "bid-estimate-check-against-takeoff",
+      "name": "Bid estimate check against the takeoff",
+      "version": "0.1.0",
+      "summary": "Before an estimate is finalised into a bid, the estimator gets one check report: quantities and units set against the takeoff, every line total recomputed, subcontractor quotes not carried or carried twice, and inclusions or exclusions the estimate contradicts. The estimator decides every number.",
+      "path": "bid-estimate-check-against-takeoff/",
+      "directory": "https://fullypowered.ai/workflows/bid-estimate-check-against-takeoff/"
+    },
+    {
       "id": "estimate-basis-pack",
       "name": "Estimate basis pack",
       "version": "0.1.0",

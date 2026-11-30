@@ -1,6 +1,6 @@
 # AI workflow templates for construction firms
 
-FullyPowered Workflow Templates for construction firms and contractors turn the AI your company already pays for into a team that knows how the work is done: an estimator with the estimate basis worksheet laid out, every gap written as a scope question, a project accountant with each pay application line compared against the schedule of values, a superintendent with the three-week look-ahead set beside everything that could hold it up. 6 workflow templates, made to be customized and deployed. All plain Markdown, all free, MIT license.
+FullyPowered Workflow Templates for construction firms and contractors turn the AI your company already pays for into a team that knows how the work is done: an estimator with the estimate basis worksheet laid out, every gap written as a scope question, a project accountant with each pay application line compared against the schedule of values, a superintendent with the three-week look-ahead set beside everything that could hold it up. 7 workflow templates, made to be customized and deployed. All plain Markdown, all free, MIT license.
 
 We are FullyPowered AI. We build AI workflows for companies, and these are the templates we start from. We publish them because a good starting point should be open to everyone. Copy one. Change it. Make it yours.
 
@@ -63,6 +63,7 @@ These are samples and a starting point, made to be changed to fit how your firm 
 
 ## The workflow templates here today
 
+- **[Bid estimate check against the takeoff](bid-estimate-check-against-takeoff/)**: Before an estimate is finalised into a bid, the estimator gets one check report: quantities and units set against the takeoff, every line total recomputed, subcontractor quotes not carried or carried twice, and inclusions or exclusions the estimate contradicts. The estimator decides every number.
 - **[Estimate basis pack](estimate-basis-pack/)**: An estimator pricing a job from drawings, takeoffs and supplier quotes gets one worksheet: every figure with its quantity source, rate source and date beside it, each exclusion listed and every gap already written as a scope question. The estimator verifies; the bid lead decides the figure.
 - **[Lender draw package index](lender-draw-package-index/)**: Before a monthly draw goes to the lender, the project finance lead has an index in the lender’s own order: every required document listed or missing, and every invoice set against the ledger. The lender decides funding; nothing is submitted.
 - **[Pay application line check](pay-application-line-check/)**: Before a progress billing goes on, the project accountant has every line compared with the schedule of values, the last certificate, the approved changes and the evidence supplied, with each arithmetic difference listed. The authorized certifier decides payment; nothing is certified.
