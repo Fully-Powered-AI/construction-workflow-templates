@@ -83,6 +83,12 @@ Testing in your environment means running it on two or three past estimates your
 3. Give your AI assistant the instruction block and the output format from the template, with your own limits in place of the ones the instructions leave open in square brackets. Paste them in as custom instructions in ChatGPT, Claude, Copilot or Gemini, or copy this whole folder into a product that loads `SKILL.md` packages. This folder stands alone; you do not need the rest of the repository.
 4. Run it on past work first, using the reviewer checklist and acceptance tests in the template, before anyone relies on it.
 
+## Companion n8n automation (optional)
+
+This template is a plain Markdown instruction set that a person runs in an AI assistant, with inputs supplied by hand each time. Teams that want the takeoff and bid tracking records collected and routed on a schedule inside n8n can pair it with an executable companion: the [Construction Takeoff & Bid Tracking Ops Pack](https://benthepythondev.gumroad.com/l/noheb) (USD 139, one time, on Gumroad). It ships an importable n8n workflow JSON file, a 550-row sample CSV dataset, a Notion workspace blueprint, an ROI calculator spreadsheet, and a setup playbook with a rollout checklist for credential wiring and schedule activation. The n8n workflow moves and checks the records; the estimator still decides every number, exactly as this template requires.
+
+Disclosure: I built and run the Construction Takeoff & Bid Tracking Ops Pack linked above and I sell it on Gumroad. This repository is not affiliated with that product.
+
 ## Related workflow templates
 
 - [Estimate basis pack](../estimate-basis-pack/)
